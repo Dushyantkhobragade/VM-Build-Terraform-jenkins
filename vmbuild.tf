@@ -31,7 +31,7 @@ resource "vsphere_virtual_machine" "vm" {
   resource_pool_id = "${data.vsphere_resource_pool.pool.id}"
   datastore_id     = "${data.vsphere_datastore.datastore.id}"
   wait_for_guest_net_timeout = 0
-  count = 2
+  count = 100
 
   num_cpus = 1
   memory   = 200
